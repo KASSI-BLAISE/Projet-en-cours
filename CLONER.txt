@@ -1,3 +1,0 @@
-git add .
-git commit -m "Mon travail en cours"
-git pull
